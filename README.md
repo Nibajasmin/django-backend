@@ -1,4 +1,4 @@
-# E-Hospitality Hospital Management System
+# HealthWave Hospital Management System
 
 ## 📌 Project Overview
 A comprehensive hospital management system built with Django REST Framework for backend API services.
